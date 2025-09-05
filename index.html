@@ -9,13 +9,13 @@
 </head>
 <body>
     <header>
-        <button onclick="toFirstTab()">Tab1</button>
-        <button onclick="toSecondTab()">Tab2</button>
+        <button id="tab-btn1" class="tab-btn active" onclick="toFirstTab()">Перша половина</button>
+        <button id="tab-btn2" class="tab-btn" onclick="toSecondTab()">Друга половина</button>
     </header>
     
     <section id="tab1">
         <dl>
-            <dt><h3>Radiobutton Example</h3></dt>
+            <dt><h3>Radiobutton Example</h3><hr></dt>
             <dd>
                 <p>
                     Це елемент для вибору 1-го варіанту з багатьох. 
@@ -31,7 +31,7 @@
                 </div>
             </dd>
 
-            <dt><h3>Checkbox Example</h3></dt>
+            <dt><h3>Checkbox Example</h3><hr></dt>
             <dd>
                 <p>
                     Це елемент для вибору декількох або всіх варіантів з багатьох. 
@@ -46,7 +46,7 @@
                 </div>
             </dd>
 
-            <dt><h3>Text input</h3></dt>
+            <dt><h3>Text input</h3><hr></dt>
             <dd>
                 <p>
                     Це інтерактивне поле для вводу тексту в рядок або форму користувачем. 
@@ -56,7 +56,7 @@
                 <input type="text" placeholder="Залишити коментарій">
             </dd>
 
-            <dt><h3>Tabs</h3></dt>
+            <dt><h3>Tabs</h3><hr></dt>
             <dd>
                 <p>
                     Елемент, що допомагає реалізувати розділення контенту не розбиваючи його між декількома сторінками/вікнами, дозволяючи доступ до нього на одній.
@@ -67,7 +67,7 @@
     </section>
     
     <section id="tab2">
-        <dt><h3>Button</h3></dt>
+        <dt><h3>Button</h3><hr></dt>
         <dd>
             <p>
                 Інтерактивний елемент для взаємодії користувача з додатком. За натискання на кнопку викликається присвоєна їй функція.
@@ -82,7 +82,7 @@
             </script>
         </dd>
         
-        <dt><h3>Text label</h3></dt>
+        <dt><h3>Text label</h3><hr></dt>
         <dd>
             <p>
                 Текстова мітка використовується у поєднанні з іншими елементами для створення заголовків та міток. 
@@ -92,7 +92,7 @@
             <label for="">Label Example</label>
         </dd>
         
-        <dt><h3>Link</h3></dt>
+        <dt><h3>Link</h3><hr></dt>
         <dd>
             <p>
                 Посилання, або гіпер-посилання використовується для(як йде з назви) посилання на іншу сторіку та переходу на сторінку за натискання на посилання.
@@ -101,14 +101,14 @@
             <a href="https://github.com/Haivop">Link Example (to GitHub)</a>
         </dd>
 
-        <dt><h3 title="Tooltip Example">Tooltip</h3></dt>
+        <dt><h3 title="Tooltip Example">Tooltip</h3><hr></dt>
         <dd>(наведіть на заголовок)
             <p>
                 Це фукція, що виводить певний текст при наведенні на елемент інтерфейсу. Вона допомагає передати користувачам призначення та спосіб використання певних елементів інтерфейсу.
             </p>
         </dd>
 
-        <dt><h3>Dropdown list</h3></dt>
+        <dt><h3>Dropdown list</h3><hr></dt>
         <dd>
             <p>
                 Спливаючий список - це компактний список з одним вибором. 
@@ -125,7 +125,7 @@
             </select>
         </dd>
 
-        <dt><h3>Data grid</h3></dt>
+        <dt><h3>Data grid</h3><hr></dt>
         <dd>
             <p>
                 Це система відображення даних в таблиці, зазвичай ці данні є інтерактивними: користувач або адміністратор може їх змінювати користуючись інтерфейсом, фільтрувати або сортувати за первними критеріями тощо. 

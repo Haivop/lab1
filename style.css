@@ -1,3 +1,32 @@
+body{
+    margin: 0;
+}
+
+header{
+    background-color: lightsalmon;
+    position: sticky;
+    top: 0;
+}
+
+.tab-btn{
+    padding: 1rem;
+    border: 0;
+    background-color: lightsalmon;
+    font-weight: 600;
+}
+
+.tab-btn:hover{
+    background-color: pink;
+}
+
+.tab-btn.active{
+    color: darkred;
+}
+
+#tab1, #tab2{
+    margin-left: 10px;
+}
+
 #tab1{
     display: block;
 }

@@ -1,26 +1,95 @@
+:root{
+    --main-color: #353935;
+    --accent-color: aquamarine;
+    --background-color: lightgray;
+}
+
+
 body{
     margin: 0;
+    background-color: var(--background-color);
 }
 
 header{
-    background-color: lightsalmon;
+    background-color: var(--main-color);
     position: sticky;
     top: 0;
+    padding: 0.5rem;
 }
 
 .tab-btn{
     padding: 1rem;
     border: 0;
-    background-color: lightsalmon;
+    border-radius: 15px;
+    background-color: var(--main-color);
+    color: var(--background-color);
     font-weight: 600;
 }
 
 .tab-btn:hover{
-    background-color: pink;
+    background-color: gray;
 }
 
 .tab-btn.active{
-    color: darkred;
+    color: var(--accent-color);
+}
+
+section{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+section > div{
+    display: block;
+    margin: 20px 0px;
+    border: 4px solid transparent;
+    border-radius: 15px;
+
+    color: var(--background-color);
+    background-color: var(--main-color);
+
+    width: 30%;
+    height: fit-content;
+}
+
+section > div:hover{
+    border: 4px solid var(--accent-color);
+    transition: border 0.3s ease-out;
+}
+
+section > div > *{
+    margin: 10px;
+}
+
+input[type='radio'], input[type='checkbox']{
+    accent-color: var(--accent-color);
+}
+
+input[type='text']{
+    background-color: var(--background-color);
+    padding: 0.3em;
+    border-radius: 5px;
+    accent-color: var(--accent-color)
+}
+
+#groups{
+    background-color: var(--main-color);
+    color: var(--background-color);
+    padding: 0.3em;
+    border: 1px solid;
+    border-radius: 5px;
+}
+
+a:link{
+    color: var(--accent-color)
+}
+
+button{
+    color: var(--accent-color);
+    background-color: gray;
+    padding: 0.4em;
+    border-radius: 15px;
 }
 
 #tab1, #tab2{
@@ -28,9 +97,18 @@ header{
 }
 
 #tab1{
-    display: block;
+    display: flex;
 }
 
 #tab2{
     display: none;
+}
+
+table{
+    border: 1px solid var(--background-color);
+}
+
+td{
+    border: 1px solid var(--background-color);
+    padding: 0.3em;
 }
